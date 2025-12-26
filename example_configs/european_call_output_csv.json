@@ -1,0 +1,14 @@
+{
+    "option_style": "european",
+    "option_type": "call",
+    "underlying_price": 100.0,
+    "strike_price": 105.0,
+    "time_to_expiry": 0.25,
+    "risk_free_rate": 0.05,
+    "volatility": 0.20,
+    "dividend_yield": 0.02,
+    "output_file": null,
+    "output_file": "european_call_results.csv",
+    "output_format": "csv",
+    "verbose": true
+}

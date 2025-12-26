@@ -1,0 +1,33 @@
+{
+  "configuration": {
+    "option_style": "american",
+    "option_type": "put",
+    "underlying_price": 100.0,
+    "strike_price": 95.0,
+    "time_to_expiry": 0.5,
+    "risk_free_rate": 0.05,
+    "volatility": 0.25,
+    "dividend_yield": 0.03,
+    "binomial_steps": 100,
+    "output_file": "american_put_results.json",
+    "output_format": "json",
+    "verbose": false
+  },
+  "results": {
+    "price": 4.276902947703317,
+    "delta": -0.3184510985385448,
+    "gamma": 0.0022175806107895824,
+    "vega": 0.002542410727434641,
+    "theta": -4.230933757630196e-05,
+    "rho": -0.0015794930797706597,
+    "option_style": "american",
+    "option_type": "put",
+    "underlying_price": 100.0,
+    "strike_price": 95.0,
+    "time_to_expiry": 0.5,
+    "risk_free_rate": 0.05,
+    "volatility": 0.25,
+    "dividend_yield": 0.03,
+    "calculation_time": "2025-11-25T22:43:34.924874"
+  }
+}

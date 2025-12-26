@@ -1,0 +1,18 @@
+{
+    "option_style": "binary",
+    "option_type": "call",
+    "underlying_price": 100.0,
+    "strike_price": 105.0,
+    "time_to_expiry": 0.25,
+    "risk_free_rate": 0.05,
+    "volatility": 0.20,
+    "dividend_yield": 0.0,
+    "binary_type": "cash_or_nothing",
+    "cash_amount": 10.0,
+    "monte_carlo_simulations": 10000,
+    "monte_carlo_time_steps": 1,
+    "output_file": null,
+    "output_file": "binary_call_results.csv",
+    "output_format": "csv",
+    "verbose": false
+}

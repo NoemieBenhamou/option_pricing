@@ -1,0 +1,14 @@
+{
+    "option_style": "american",
+    "option_type": "put",
+    "underlying_price": 100.0,
+    "strike_price": 95.0,
+    "time_to_expiry": 0.5,
+    "risk_free_rate": 0.05,
+    "volatility": 0.25,
+    "dividend_yield": 0.03,
+    "binomial_steps": 100,
+    "output_file": "american_put_results.json",
+    "output_format": "console",
+    "verbose": false
+}

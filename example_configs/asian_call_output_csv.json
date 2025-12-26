@@ -1,0 +1,16 @@
+{
+    "option_style": "asian",
+    "option_type": "call",
+    "underlying_price": 100.0,
+    "strike_price": 100.0,
+    "time_to_expiry": 1.0,
+    "risk_free_rate": 0.05,
+    "volatility": 0.30,
+    "dividend_yield": 0.02,
+    "averaging_type": "arithmetic",
+    "monte_carlo_simulations": 10000,
+    "monte_carlo_time_steps": 252,
+    "output_file": "asian_call_results.csv",
+    "output_format": "csv",
+    "verbose": true
+}
